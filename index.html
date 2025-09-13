@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form2</title>
+</head>
+<body>
+    <form name="form1" action="serverPage2" method="post">
+        <table bgcolor="silver" align="center" cellspacing="10px" cellpadding="10px">
+            <caption><h3>Registration Form</h3></caption>
+
+            <tr>
+                <td>
+                    <label for="fname">First Name</label><br>
+                    <input type="text" id="fname" name="name1" placeholder="Enter your first name" required>
+                </td>
+                <td>
+                    <label for="lname">Last Name</label><br>
+                    <input type="text" id="lname" name="name2" placeholder="Enter your last name" required>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="bday">Birthday</label><br>
+                    <input type="date" id="bday" name="name3" required>
+                </td>
+                <td>
+                    <label>Gender</label><br>
+                    
+                    <input type="radio" id="male" name="gender" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" required>
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label id="id5">Email</label><br>
+                    <input type="mail" id="id5" name="name5" placeholder="enter mail" required>
+                </td>
+                <td>
+                    <label id="id6">Phone number</label><br>
+                    <input type="tel" id="id6" name="name6" placeholder="phone number" required>
+                </td>
+            </tr>
+            <tr>
+    <td>
+        <label for="subject">Subjects</label><br>
+        <input list="subjects" id="subject" name="subject" placeholder="Choose or type subject" required>
+        <datalist id="subjects">
+            <option value="Math">
+            <option value="Science">
+            <option value="English">
+            <option value="History">
+            <option value="Computer Science">
+        </datalist>
+         </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" value="submit" style="background-color: blue; color: white;" >
+            </td>
+        </tr>
+
+
+        </table>
+    </form>
+</body>
+</html>
